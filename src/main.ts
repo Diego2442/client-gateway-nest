@@ -21,6 +21,8 @@ async function bootstrap() {
 
   app.useGlobalFilters(new RpcCustomExceptionFilter())
 
+  console.log('Hola Mundo')
+
   await app.listen(process.env.PORT ?? 3000);
   logger.log(`Gateway running on port ${envs.port}`)
 }
